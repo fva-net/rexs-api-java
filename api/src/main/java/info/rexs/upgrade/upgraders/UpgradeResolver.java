@@ -107,6 +107,14 @@ public class UpgradeResolver {
 				return upgrader.doupgrade();
 			}
 		});
+
+		register(RexsStandardVersions.V2_0_0, RexsStandardVersions.V2_1_0, new ModelUpgrader() {
+			@Override
+			public ModelUpgraderResult upgrade(RexsModel rexsModel, boolean strictMode) throws RexsUpgradeException {
+				ModelUpgraderV20toV21 upgrader = new ModelUpgraderV20toV21(rexsModel, strictMode);
+				return upgrader.doupgrade();
+			}
+		});
 	}
 
 	/**
