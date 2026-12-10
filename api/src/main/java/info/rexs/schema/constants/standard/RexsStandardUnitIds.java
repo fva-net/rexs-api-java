@@ -26,7 +26,7 @@ import info.rexs.schema.constants.RexsUnitId;
 /**
  * This class represents a REXS unit.
  * <p>
- * It contains constants for all units of official REXS versions (1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 2.0.0).
+ * It contains constants for all units of official REXS versions (1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 2.0.0, 2.1.0).
  *
  * @author FVA GmbH
  */

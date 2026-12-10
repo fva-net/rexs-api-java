@@ -1,0 +1,909 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rexsChangelog fromVersion="2.0.0" toVersion="2.1.0">
+    <componentChanges>
+        <componentChange type="ADD" id="feather_key_groove">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="tapered_shaft">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="splined_shaft">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="notch_data_set">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="shaft_shoulder_in_hollow_shaft">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="shaft_shoulder_in_hollow_shaft_with_undercut">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="gearing_on_shaft_shoulder">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="shaft_shoulder_with_undercutting_gearing">
+            <changedValues/>
+        </componentChange>
+        <componentChange type="ADD" id="shaft_shoulder_with_undercut_with_undercutting_gearing">
+            <changedValues/>
+        </componentChange>
+    </componentChanges>
+    <attributeChanges>
+        <attributeChange type="ADD" id="type_of_splined_shaft" numericId="202066">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_tension_compression_normal_u" numericId="202067">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_tension_compression_normal_phi" numericId="202068">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_tension_compression_shear" numericId="202069">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_bending_normal_phi" numericId="202070">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_bending_normal_u" numericId="202071">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_bending_shear" numericId="202072">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_torsion_normal_phi" numericId="202073">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_torsion_normal_u" numericId="202074">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="notch_stress_concentration_factors_torsion_shear" numericId="202075">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="helix_angle_at_working_pitch_diameter" numericId="202105">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="preload_stiffness_surface_contact" numericId="202283">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="tooth_thickness_lower_deviation_din_3967_1978" numericId="202320">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="tooth_thickness_upper_deviation_din_3967_1978" numericId="202321">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="ADD" id="number_of_usable_teeth" numericId="202322">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="effective_inner_diameter" numericId="14580">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="pressure_of_lubricant" numericId="15066">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="velocity_of_lubricant" numericId="15068">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="volume_flow" numericId="15067">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="density_of_lubricant" numericId="15069">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="kinematic_viscosity_of_lubricant" numericId="16273">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="hole_diameter" numericId="16269">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="volume_flow_through_pump" numericId="16326">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="orifice_diameter" numericId="16684">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="relative_position_of_hole" numericId="17075">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="pipe_length" numericId="16274">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="measured_effective_inner_diameters" numericId="16712">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="measured_reynolds_numbers_for_given_diameters" numericId="16713">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="measured_zeta_values_for_given_diameters" numericId="16714">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="DELETE" id="switch_t_connector_calculation_method" numericId="17649">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="EDIT" id="number_of_teeth" numericId="347">
+            <changedValues/>
+        </attributeChange>
+        <attributeChange type="EDIT" id="upper_backlash_allowance_referenced_to_span" numericId="776">
+            <changedValues>
+                <changedValue key="symbol" oldValue="" newValue="A_We">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="lower_backlash_allowance_referenced_to_span" numericId="777">
+            <changedValues>
+                <changedValue key="symbol" oldValue="" newValue="A_Wi">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="addendum_modification_coefficient_after_finishing" numericId="783">
+            <changedValues>
+                <changedValue key="name" lang="en" oldValue="Addendum modification coefficient (profile shift coefficient) finished gear" newValue="Profile shift coefficient finished gear">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="addendum_modification_coefficient" numericId="784">
+            <changedValues>
+                <changedValue key="name" lang="en" oldValue="Addendum modification coefficient (profile shift coefficient)" newValue="Profile shift coefficient">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="sum_of_addendum_modification_coefficients" numericId="1057">
+            <changedValues>
+                <changedValue key="symbol" oldValue="" newValue="Σx">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+                <changedValue key="name" lang="de" oldValue="Profilverschiebungssumme" newValue="Summe der Profilverschiebungsfaktoren">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+                <changedValue key="name" lang="en" oldValue="Sum of addendum modification coefficients (profile shift coefficients)" newValue="Sum of profile shift coefficients">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="generated_addendum_modification_coefficient" numericId="2406">
+            <changedValues>
+                <changedValue key="name" lang="en" oldValue="Generated addendum modification coefficient (profile shift coefficient)" newValue="Generating profile shift coefficient">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="transverse_circular_pitch_on_reference_diameter" numericId="988">
+            <changedValues>
+                <changedValue key="name" lang="de" oldValue="Stirnteilung auf dem Teilkreis" newValue="Stirnteilung auf dem Teilzylinder">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+                <changedValue key="name" lang="en" oldValue="Transverse circular pitch on reference circle" newValue="Transverse pitch on the reference diameter">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="transverse_base_pitch" numericId="4202">
+            <changedValues>
+                <changedValue key="name" lang="en" oldValue="Transverse base pitch" newValue="Transverse base pitch on the path of contact">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="normal_base_pitch" numericId="4203">
+            <changedValues>
+                <changedValue key="name" lang="en" oldValue="Normal base pitch" newValue="Normal base pitch on path of contact">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="addendum_modification" numericId="4198">
+            <changedValues>
+                <changedValue key="name" lang="en" oldValue="Addendum modification (profile shift)" newValue="Profile shift">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="normal_circular_pitch" numericId="15124">
+            <changedValues>
+                <changedValue key="name" lang="de" oldValue="Normalteilung" newValue="Normalteilung auf dem Teilzylinder">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+                <changedValue key="name" lang="en" oldValue="Normal circular pitch" newValue="Normal pitch on the reference diameter">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="generated_addendum_modification_coefficient_upper_deviation" numericId="15070">
+            <changedValues>
+                <changedValue key="symbol" oldValue="x_Ee" newValue="x_Es">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+                <changedValue key="name" lang="de" oldValue="Erzeugungs-Profilverschiebungsfaktor (oberes Abmaß)" newValue="Oberer Grenzwert des Erzeugungs-Profilverschiebungsfaktors">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+                <changedValue key="name" lang="en" oldValue="Generated addendum modification coefficient (profile shift coefficient) (upper deviation)" newValue="Upper limit generating profile shift coefficient">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+        <attributeChange type="EDIT" id="generated_addendum_modification_coefficient_lower_deviation" numericId="15071">
+            <changedValues>
+                <changedValue key="name" lang="de" oldValue="Erzeugungs-Profilverschiebungsfaktor (unteres Abmaß)" newValue="Unterer Grenzwert des Erzeugungs-Profilverschiebungsfaktors">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+                <changedValue key="name" lang="en" oldValue="Generated addendum modification coefficient (profile shift coefficient) (lower deviation)" newValue="Lower limit generating profile shift coefficient">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges/>
+                </changedValue>
+            </changedValues>
+        </attributeChange>
+    </attributeChanges>
+    <mappingChanges>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="u_coordinate_on_shaft" attributeNumericId="348"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="mean_peak_to_valley_roughness_bore_surface_iso_4287_1997" attributeNumericId="559"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="mean_peak_to_valley_roughness_bore_surface_iso_4287_1997" attributeNumericId="559"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="inner_diameter" attributeNumericId="6691"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="outer_diameter" attributeNumericId="6692"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="mean_peak_to_valley_roughness_iso_4287_1997" attributeNumericId="1390"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="mean_peak_to_valley_roughness_iso_4287_1997" attributeNumericId="1390"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="mean_peak_to_valley_roughness_iso_4287_1997" attributeNumericId="1390"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="mean_peak_to_valley_roughness_iso_4287_1997" attributeNumericId="1390"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="mean_peak_to_valley_roughness_iso_4287_1997" attributeNumericId="1390"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="mean_peak_to_valley_roughness_iso_4287_1997" attributeNumericId="1390"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="notch_radius" attributeNumericId="1388"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="notch_radius" attributeNumericId="1388"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="notch_radius" attributeNumericId="1388"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="notch_radius" attributeNumericId="1388"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="notch_radius" attributeNumericId="1388"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="notch_radius" attributeNumericId="1388"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="notch_radius" attributeNumericId="1388"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="notch_diameter" attributeNumericId="1393"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="notch_depth" attributeNumericId="788"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="notch_depth" attributeNumericId="788"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="notch_depth" attributeNumericId="788"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="notch_depth" attributeNumericId="788"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="notch_depth" attributeNumericId="788"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="notch_depth" attributeNumericId="788"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="notch_depth" attributeNumericId="788"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="shape_of_undercut" attributeNumericId="16072"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="shape_of_undercut" attributeNumericId="16072"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="undercut_width_axial" attributeNumericId="16071"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="undercut_width_axial" attributeNumericId="16071"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="undercut_width_radial" attributeNumericId="16070"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="undercut_width_radial" attributeNumericId="16070"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="depth_of_insert_radial" attributeNumericId="14243"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="depth_of_insert_radial" attributeNumericId="14243"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="depth_of_insert_axial" attributeNumericId="16069"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="depth_of_insert_axial" attributeNumericId="16069"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="radial_maching_allowance_din_509_2006" attributeNumericId="21022"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="radial_maching_allowance_din_509_2006" attributeNumericId="21022"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="axial_maching_allowance_din_509_2006" attributeNumericId="21023"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="axial_maching_allowance_din_509_2006" attributeNumericId="21023"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="safety_factor_cracking_din_743_2012" attributeNumericId="8708"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="safety_factor_fatigue_fracture_din_743_2012" attributeNumericId="5492"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="safety_factor_plastic_deformation_din_743_2012" attributeNumericId="5493"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="axial_force_maximum_din_743_2012" attributeNumericId="11282"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="axial_force_stress_ratio_din_743_2012" attributeNumericId="11294"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="axial_force_upper_value_din_743_2012" attributeNumericId="11291"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="bending_torque_maximum_din_743_2012" attributeNumericId="11283"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="bending_torque_stress_ratio_din_743_2012" attributeNumericId="11295"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="bending_torque_upper_value_din_743_2012" attributeNumericId="11292"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="torsion_torque_maximum_din_743_2012" attributeNumericId="11284"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="torsion_torque_stress_ratio_din_743_2012" attributeNumericId="11296"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="torsion_torque_upper_value_din_743_2012" attributeNumericId="11293"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="maximum_stress_tension_compression_din_743_2012" attributeNumericId="5741"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="maximum_stress_bending_din_743_2012" attributeNumericId="5742"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="maximum_stress_torsion_din_743_2012" attributeNumericId="5143"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="mean_stress_tension_compression_din_743_2012" attributeNumericId="5735"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="mean_stress_bending_din_743_2012" attributeNumericId="5736"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="mean_stress_torsion_din_743_2012" attributeNumericId="5737"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="stress_amplitude_tension_compression_din_743_2012" attributeNumericId="5738"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="stress_amplitude_bending_din_743_2012" attributeNumericId="5739"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="stress_amplitude_torsion_din_743_2012" attributeNumericId="5740"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="alternating_tensile_strength_din_743_2012" attributeNumericId="11321"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="alternating_bending_strength_din_743_2012" attributeNumericId="11322"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="alternating_torsion_strength_din_743_2012" attributeNumericId="11323"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="fatigue_tensile_strength_din_743_2012" attributeNumericId="11309"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="fatigue_bending_strength_din_743_2012" attributeNumericId="11310"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="fatigue_torsion_strength_din_743_2012" attributeNumericId="11311"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="tensile_yield_stress_din_743_2012" attributeNumericId="11185"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="bending_yield_stress_din_743_2012" attributeNumericId="11186"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="torsional_yield_stress_din_743_2012" attributeNumericId="11187"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="technological_size_factor_tensile_strength_din_743_2012" attributeNumericId="5709"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="technological_size_factor_yield_strength_din_743_2012" attributeNumericId="5710"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="geometrical_size_factor_tension_compression_din_743_2012" attributeNumericId="5711"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="geometrical_size_factor_bending_din_743_2012" attributeNumericId="5712"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="geometrical_size_factor_torsion_din_743_2012" attributeNumericId="5713"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="combined_influence_factor_tension_compression_din_743_2012" attributeNumericId="5722"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="combined_influence_factor_bending_din_743_2012" attributeNumericId="5723"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="combined_influence_factor_torsion_din_743_2012" attributeNumericId="5724"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="static_supporting_effect_tension_compression_din_743_2012" attributeNumericId="5728"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="static_supporting_effect_bending_din_743_2012" attributeNumericId="5729"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="static_supporting_effect_torsion_din_743_2012" attributeNumericId="5730"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="increase_factor_yield_strength_tension_compression_din_743_2012" attributeNumericId="5725"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="increase_factor_yield_strength_bending_din_743_2012" attributeNumericId="5726"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="increase_factor_yield_strength_torsion_din_743_2012" attributeNumericId="5727"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="notch_factor_tension_compression_din_743_2012" attributeNumericId="5706"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="notch_factor_bending_din_743_2012" attributeNumericId="5707"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="notch_factor_torsion_din_743_2012" attributeNumericId="5708"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="form_factor_tension_compression_din_743_2012" attributeNumericId="5694"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="form_factor_bending_din_743_2012" attributeNumericId="5695"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="form_factor_torsion_din_743_2012" attributeNumericId="5696"/>
+        <mappingChange type="ADD" componentId="notch_data_set" attributeId="set_ids" attributeNumericId="21038"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="surface_treatment_category_din_743_2012" attributeNumericId="5753"/>
+        <mappingChange type="ADD" componentId="feather_key_groove" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="ADD" componentId="gearing_on_shaft_shoulder" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_in_hollow_shaft_with_undercut" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="ADD" componentId="shaft_shoulder_with_undercutting_gearing" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="ADD" componentId="splined_shaft" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="ADD" componentId="tapered_shaft" attributeId="depth_of_surface_hardening_at_450_hv" attributeNumericId="200675"/>
+        <mappingChange type="DELETE" componentId="radial_plain_bearing_hole" attributeId="hole_diameter" attributeNumericId="16269"/>
+    </mappingChanges>
+    <relationChanges>
+        <relationChange type="EDIT" id="assembly" numericId="1">
+            <changedValues>
+                <changedValue key="allowedCombinations">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="feather_key_groove"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="feather_key_groove"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="gearing_on_shaft_shoulder"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="splined_shaft"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft_shoulder"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft_shoulder_with_undercutting_gearing"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="shaft_shoulder_in_hollow_shaft"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="shaft_shoulder_with_undercutting_gearing"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft_shoulder_with_undercut"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="tapered_shaft"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="splined_shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="gearing_on_shaft_shoulder"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft_shoulder_in_hollow_shaft_with_undercut"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="transverse_bore"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="tapered_shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="v_notch"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="round_groove"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft_shoulder_in_hollow_shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="shaft"/>
+                            <allowedCombinationRole roleId="part" componentId="shaft_shoulder_in_hollow_shaft_with_undercut"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="assembly" componentId="rectangular_groove"/>
+                            <allowedCombinationRole roleId="part" componentId="point_list"/>
+                        </allowedCombinationChange>
+                    </allowedCombinationChanges>
+                </changedValue>
+            </changedValues>
+        </relationChange>
+        <relationChange type="EDIT" id="reference" numericId="7">
+            <changedValues>
+                <changedValue key="allowedCombinations">
+                    <enumValueChanges/>
+                    <roleChanges/>
+                    <allowedCombinationChanges>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="shaft_shoulder_with_undercutting_gearing"/>
+                            <allowedCombinationRole roleId="referenced" componentId="involute_spline_gear_shaft"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing"/>
+                            <allowedCombinationRole roleId="referenced" componentId="cylindrical_gear"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="feather_key_connection"/>
+                            <allowedCombinationRole roleId="referenced" componentId="material"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="gearing_on_shaft_shoulder"/>
+                            <allowedCombinationRole roleId="referenced" componentId="cylindrical_gear"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="shaft_shoulder_with_undercut_with_undercutting_gearing"/>
+                            <allowedCombinationRole roleId="referenced" componentId="involute_spline_gear_shaft"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="point_list"/>
+                            <allowedCombinationRole roleId="referenced" componentId="notch_data_set"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="shaft_shoulder_with_undercutting_gearing"/>
+                            <allowedCombinationRole roleId="referenced" componentId="cylindrical_gear"/>
+                        </allowedCombinationChange>
+                        <allowedCombinationChange type="ADD">
+                            <allowedCombinationRole roleId="origin" componentId="gearing_on_shaft_shoulder"/>
+                            <allowedCombinationRole roleId="referenced" componentId="involute_spline_gear_shaft"/>
+                        </allowedCombinationChange>
+                    </allowedCombinationChanges>
+                </changedValue>
+            </changedValues>
+        </relationChange>
+    </relationChanges>
+</rexsChangelog>

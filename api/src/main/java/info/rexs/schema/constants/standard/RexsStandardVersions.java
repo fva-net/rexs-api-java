@@ -53,11 +53,16 @@ public final class RexsStandardVersions {
 	public static final RexsVersion V2_0_0 = RexsVersion.create("2.0.0", null, "2.0.0");
 
 	/**
+	 * Version 2.1.0 of the REXS schema.
+	 */
+	public static final RexsVersion V2_1_0 = RexsVersion.create("2.1.0", null, "2.1.0");
+
+	/**
 	 * @return
 	 * 				The latest official REXS {@link RexsVersion}.
 	 */
 	public static RexsVersion getLatest() {
-		return V2_0_0;
+		return V2_1_0;
 	}
 
 	/**
