@@ -23,7 +23,7 @@
 	<parent>
 		<groupId>io.github.fva-net</groupId>
 		<artifactId>rexs-api-java-project</artifactId>
-		<version>0.16.1-SNAPSHOT</version>
+		<version>0.16.1</version>
 		<relativePath>../pom.xml</relativePath>
 	</parent>
 
